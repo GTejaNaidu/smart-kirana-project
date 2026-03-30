@@ -1,0 +1,67 @@
+
+> smart-kirana-platform@0.1.0 lint
+> eslint
+
+
+C:\Users\tejan\OneDrive\Desktop\SKS\smart-kirana-platform\src\app\dashboard\page.tsx
+  93:51  warning  'index' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\tejan\OneDrive\Desktop\SKS\smart-kirana-platform\src\app\products\page.tsx
+  87:6  warning  '_e' is defined but never used  @typescript-eslint/no-unused-vars
+  95:6  warning  '_e' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\tejan\OneDrive\Desktop\SKS\smart-kirana-platform\src\components\layout-intelligence\DraggableItem.tsx
+  120:7   warning  The attribute aria-selected is not supported by the role button                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                jsx-a11y/role-supports-aria-props
+  169:10  error    Error: Cannot create components during render
+
+Components created during render will reset their state each time they are created. Declare components outside of render.
+
+C:\Users\tejan\OneDrive\Desktop\SKS\smart-kirana-platform\src\components\layout-intelligence\DraggableItem.tsx:169:10
+  167 |       >
+  168 |         {/* Icon */}
+> 169 |         <IconComponent
+      |          ^^^^^^^^^^^^^ This component is created during render
+  170 |           size={iconSize}
+  171 |           className="shrink-0 transition-transform duration-200"
+  172 |           aria-hidden="true"
+
+C:\Users\tejan\OneDrive\Desktop\SKS\smart-kirana-platform\src\components\layout-intelligence\DraggableItem.tsx:66:25
+  64 | }) => {
+  65 |   const [isDragging, setIsDragging] = useState(false);
+> 66 |   const IconComponent = getIcon(item.icon);
+     |                         ^^^^^^^^^^^^^^^^^^ The component is created during render here
+  67 |   const iconSize = item.w === 1 && item.h === 1 ? 18 : 26;
+  68 |
+  69 |   const handleDragStart = useCallback(  react-hooks/static-components
+
+C:\Users\tejan\OneDrive\Desktop\SKS\smart-kirana-platform\src\components\layout-intelligence\LayoutCanvas.tsx
+    9:3  warning  'Layers' is defined but never used                   @typescript-eslint/no-unused-vars
+   10:3  warning  'Settings2' is defined but never used                @typescript-eslint/no-unused-vars
+   13:3  warning  'RotateCcw' is defined but never used                @typescript-eslint/no-unused-vars
+   16:3  warning  'ChevronRight' is defined but never used             @typescript-eslint/no-unused-vars
+  127:9  error    'newItems' is never reassigned. Use 'const' instead  prefer-const
+
+C:\Users\tejan\OneDrive\Desktop\SKS\smart-kirana-platform\src\components\layout-intelligence\SimulationLayer.tsx
+  18:7  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\tejan\OneDrive\Desktop\SKS\smart-kirana-platform\src\components\layout-intelligence\SimulationLayer.tsx:18:7
+  16 |   useEffect(() => {
+  17 |     if (!isVisible) {
+> 18 |       setTrails({});
+     |       ^^^^^^^^^ Avoid calling setState() directly within an effect
+  19 |       return;
+  20 |     }
+  21 |  react-hooks/set-state-in-effect
+
+C:\Users\tejan\OneDrive\Desktop\SKS\smart-kirana-platform\src\components\ui\ProductCard.tsx
+  4:8  warning  'Image' is defined but never used  @typescript-eslint/no-unused-vars
+
+✖ 12 problems (3 errors, 9 warnings)
+  1 error and 0 warnings potentially fixable with the `--fix` option.
+

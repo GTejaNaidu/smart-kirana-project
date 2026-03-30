@@ -1,36 +1,74 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Smart Kirana Platform 🏪
 
-## Getting Started
+Welcome to the **Smart Kirana Platform**! This is a modern, high-performance web application designed to help local Kirana (grocery) store owners run their businesses like a tech company. 
 
-First, run the development server:
+Built with state-of-the-art technologies, this platform goes beyond a simple storefront by integrating AI-driven store layout optimizations, real-time foot traffic simulations, and comprehensive inventory analytics.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🌟 Key Features
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. **Intelligent Storefront**
+   - **Dynamic Product Catalog**: Browse, filter, and search through various categories (Grains, Dairy, Snacks, etc.) with a beautiful dark-mode UI.
+   - **Smooth Cart Experience**: A fully animated, slide-out Cart Drawer with real-time subtotal calculations and quantity management.
+   
+2. **Dashboard & Analytics**
+   - **Real-Time KPIs**: Track Monthly Revenue, Daily Orders, Active Products, and New Customers.
+   - **Interactive Charts**: Visualize 30-day revenue trends using high-performance responsive Line Charts.
+   - **Inventory Management**: Track stock levels, SKUs, and product statuses (In Stock, Low Stock, Out of Stock).
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+3. **🧠 Layout Intelligence (Core Module)**
+   - **Interactive Canvas**: Mathematically modeled 12x8 layout grid representing the physical store floor plan.
+   - **Foot-Traffic Simulation**: A custom-built physics engine simulating real customer movement patterns navigating obstacles to reach high-demand items.
+   - **Heatmap Analytics**: Spatial tracking data visualizes store bottlenecks and dead-zones via translucent radial-gradient heatmaps.
+   - **AI Optimizer**: Automatically detects flow bottlenecks and provides one-click optimization suggestions that instantly rearrange the store's digital hardware.
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## 🛠 Tech Stack
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Core framework**: [Next.js v16](https://nextjs.org/) & [React v19](https://react.dev/)
+- **Language**: [TypeScript](https://www.typescriptlang.org/)
+- **Styling**: [Tailwind CSS v4](https://tailwindcss.com/)
+- **Animations**: [Framer Motion](https://www.framer.com/motion/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+- **Charts**: [Recharts](https://recharts.org/)
+- **State/Hooks**: [Zustand](https://github.com/pmndrs/zustand)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## 🚀 Getting Started
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Ensure you have [Node.js](https://nodejs.org/) installed on your machine.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. **Navigate to the project directory**:
+   ```bash
+   cd smart-kirana-platform
+   ```
+
+2. **Install the dependencies**:
+   ```bash
+   npm install
+   ```
+
+3. **Start the development server**:
+   ```bash
+   npm run dev
+   ```
+
+4. **Open your browser**:
+   Navigate to [http://localhost:3000](http://localhost:3000) to view the application.
+
+---
+
+## 📂 Project Structure Highlights
+
+- `src/app/` - Next.js App Router layout and pages (Dashboard, Products, Home).
+- `src/components/ui/` - Reusable interface components (Cards, Badges, Buttons, CartDrawer).
+- `src/components/layout/` - Global navigational components (Navbar, Sidebar, Footer).
+- `src/components/layout-intelligence/` - Complex logic for the AI Layout Canvas, Draggable Items, and simulation loop.
+- `src/lib/` - Shared utilities, motion configurations, and mock data.
+
+---
+
+*Designed and developed specifically for local store owners to scale their operations securely and beautifully.*
